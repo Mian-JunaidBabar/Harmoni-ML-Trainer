@@ -1,0 +1,15 @@
+# Environments
+harmoni-ml/
+env/
+__pycache__/
+
+# Data (CRITICAL TO IGNORE)
+data/*.csv
+data/*.json
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# OS Files
+.DS_Store
